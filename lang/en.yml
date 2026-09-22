@@ -1,0 +1,70 @@
+en:
+  Antlion\SwiperSlider\Elements\ElementSlider:
+    BlockType: Slider
+    PLURALNAME: Sliders
+    PLURALS:
+      one: 'A Slider'
+      other: '{count} Sliders'
+    SINGULARNAME: Slider
+    db_Autoplay: Autoplay
+    db_AutoplayDelay: 'Autoplay delay'
+    db_AutoplayProgress: 'Autoplay progress'
+    db_DesktopHeight: 'Desktop height'
+    db_DesktopWidth: 'Desktop width'
+    db_Effect: Effect
+    db_Lazy: Lazy
+    db_Loop: Loop
+    db_MobileHeight: 'Mobile height'
+    db_MobileWidth: 'Mobile width'
+    db_Navigation: Navigation
+    db_Pagination: Pagination
+    db_Scrollbar: Scrollbar
+    db_Speed: Speed
+    has_many_Slides: Slides
+  Antlion\SwiperSlider\Extension\SwiperSlider:
+    db_Autoplay: Autoplay
+    db_AutoplayDelay: 'Autoplay delay'
+    db_AutoplayProgress: 'Autoplay progress'
+    db_DesktopHeight: 'Desktop height'
+    db_DesktopWidth: 'Desktop width'
+    db_Effect: Effect
+    db_Lazy: Lazy
+    db_Loop: Loop
+    db_Margin: Margin
+    db_MobileHeight: 'Mobile height'
+    db_MobileWidth: 'Mobile width'
+    db_Navigation: Navigation
+    db_Pagination: Pagination
+    db_Scrollbar: Scrollbar
+    db_Speed: Speed
+    has_many_Slides: Slides
+  Antlion\SwiperSlider\Model\SlideImage:
+    PLURALNAME: Slides
+    PLURALS:
+      one: 'A Slide'
+      other: '{count} Slides'
+    SINGULARNAME: Slide
+    db_Align: Align
+    db_Content: Content
+    db_ContentBg: 'Content bg'
+    db_Description: Description
+    db_EndDate: 'End date'
+    db_Headline: Headline
+    db_MediaType: 'Media type'
+    db_Name: Name
+    db_OverlayOpacity: 'Overlay opacity'
+    db_SortOrder: 'Sort order'
+    db_StartDate: 'Start date'
+    db_Theme: Theme
+    db_Version: Version
+    db_VideoEnd: 'Video end'
+    db_VideoStart: 'Video start'
+    has_many_Links: Links
+    has_one_CoverLink: 'Cover link'
+    has_one_ElementSlider: 'Element slider'
+    has_one_Image: Image
+    has_one_MobileImage: 'Mobile image'
+    has_one_Parent: Parent
+    has_one_VideoMP4: VideoMP4
+    has_one_VideoPoster: 'Video poster'
+    has_one_VideoWebM: 'Video web M'
