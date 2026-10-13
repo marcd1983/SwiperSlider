@@ -18,7 +18,11 @@ class ElementSliderController extends ElementController
             return;
         }
 
-        Requirements::javascript('antlion/swiper-slider:client/js/swiper-bundle.min.js');
+        // Swiper is already loaded globally by the theme's foundation-theme.js
+        // combine_files() bundle (see PageController::init()) on every page -
+        // requiring our own copy here under a different URL meant visitors
+        // downloaded it twice. Registration order guarantees that global
+        // bundle is output before this element's init script below.
 
         $id      = (int) $element->ID;
         $options = $element->getSwiperOptionsJSON();
