@@ -16,8 +16,8 @@
   <% if $Pagination %><div class="swiper-pagination"></div><% end_if %>
   <% if $Navigation %>
     <div class="swiper-button-container">
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-button-next"></div>
+      <button type="button" class="swiper-button-prev" aria-label="Previous slide"></button>
+      <button type="button" class="swiper-button-next" aria-label="Next slide"></button>
     </div>
   <% end_if %>
   <% if $Autoplay && $AutoplayProgress %>

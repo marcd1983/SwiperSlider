@@ -33,6 +33,16 @@ trait SwiperConfigProvider
             'effect' => $r->Effect ?: 'slide',
             'loop'   => (bool) $r->Loop,
             'speed'  => (int) ($r->Speed ?: 600),
+            // Always on, not an editor-facing toggle like the options below -
+            // keyboard defaults to disabled in Swiper itself, and while a11y
+            // defaults to enabled once configured, neither module actually
+            // activates in the bundled build without its key being passed.
+            'keyboard' => ['enabled' => true],
+            'a11y' => [
+                'enabled' => true,
+                'prevSlideMessage' => 'Previous slide',
+                'nextSlideMessage' => 'Next slide',
+            ],
         ];
 
         if ($r->Pagination) {
